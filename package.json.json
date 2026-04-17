@@ -1,0 +1,16 @@
+{
+  "name": "mailflow-tracking-server",
+  "version": "1.0.0",
+  "description": "Mailflow email open tracking server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.6.0",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5"
+  }
+}
